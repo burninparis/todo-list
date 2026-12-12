@@ -1,0 +1,63 @@
+/* Переменные лучше ставить в самом начале файла */
+:root {
+    --bg-color: #0b0720;
+    --text-color: hsl(261, 100%, 86%);
+    --btn-bg: #a569bd;
+    --wtf: #d1b8ff;
+}
+
+body.dark-theme {
+    --bg-color: #6e473b;
+    --text-color: #e1d4c2;
+    --btn-bg: #a78d78;
+    --wtf: #e1d4c2;
+}
+
+input{
+    background: var(--wtf);
+    border: 0px;
+}
+
+button{
+    background-color: var(--btn-bg);
+    transition: 0.3s;
+    border: 1px solid var(--text-color);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+li {
+    transition: 0.5s;
+    color: var(--text-color); /* Теперь цвет берется из переменной темы */
+    width: fit-content;
+    user-select: none;
+    cursor: pointer;
+}
+
+li:hover {
+    color: red;
+    transition: 0.5s;
+}
+
+li::marker {
+    color: var(--text-color); /* Цифры списка тоже будут менять цвет */
+}
+
+.selected {
+    background-color: var(--wtf);
+    color: var(--btn-bg);
+}
+
+h1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+#lightMode {
+    width: 50px;
+    height: 50px;
+}
