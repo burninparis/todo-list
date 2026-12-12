@@ -1,4 +1,4 @@
-/* Переменные лучше ставить в самом начале файла */
+
 :root {
     --bg-color: #0b0720;
     --text-color: hsl(261, 100%, 86%);
@@ -32,7 +32,7 @@ body {
 
 li {
     transition: 0.5s;
-    color: var(--text-color); /* Теперь цвет берется из переменной темы */
+    color: var(--text-color); 
     width: fit-content;
     user-select: none;
     cursor: pointer;
@@ -44,7 +44,7 @@ li:hover {
 }
 
 li::marker {
-    color: var(--text-color); /* Цифры списка тоже будут менять цвет */
+    color: var(--text-color);
 }
 
 .selected {
